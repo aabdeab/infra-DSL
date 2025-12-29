@@ -1,0 +1,58 @@
+# Eclipse
+.metadata
+.settings/
+.loadpath
+.recommenders
+.project
+.classpath
+
+# Xtext generated files
+**/bin/
+**/src-gen/
+**/xtend-gen/
+**/test-bin/
+**/*.xtendbin
+**/*.xtextbin
+**/model/generated/
+
+# Build output
+target/
+build/
+
+# Maven
+pom.xml.versionsBackup
+dependency-reduced-pom.xml
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# NetBeans
+nb-configuration.xml
+nbproject/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~.nib

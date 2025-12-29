@@ -1,0 +1,29 @@
+grammar org.xtext.example.mydsl.MyDsl with org.eclipse.xtext.common.Terminals
+
+generate myDsl "http://www.xtext.org/example/mydsl/MyDsl"
+
+Infrastructure:
+    'Infrastructure' name=ID '{'
+        'region' region=STRING
+        (elements+=Element)*
+    '}';
+
+Element:
+    Reseau | Serveur | Stockage;
+
+Reseau:
+    'Network' name=ID '{'
+        'cidr' cidr=STRING
+    '}';
+
+Serveur:
+    'Server' name=ID '{'
+        'cpu' cpu=INT
+        'ram' ram=INT
+        'in' inNetwork=[Reseau]
+    '}';
+
+Stockage:
+    'Storage' name=ID '{'
+        'sizeGB' sizeGB=INT
+    '}';
